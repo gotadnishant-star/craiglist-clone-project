@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Craigslist Style Interface</title>
+  <style>
+   body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #f4f6f9; /* light background */
+}
+
+header {
+  text-align: center;
+  padding: 15px;
+  background-color: #2c3e50; /* dark header */
+  color: white;
+}
+
+header h1 {
+  margin: 0;
+}
+
+nav {
+  margin-top: 10px;
+}
+
+nav a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #f1c40f; /* gold links */
+}
+
+nav a:hover {
+  color: #e67e22; /* orange hover */
+}
+
+.layout {
+  display: flex;
+  margin: 20px;
+}
+
+.sidebar, .regions {
+  width: 220px;
+  font-size: 14px;
+  background-color: #ecf0f1; /* light gray panels */
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+
+.main {
+  flex: 1;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  gap: 20px;
+  background-color: #ffffff; /* white center */
+  padding: 10px;
+  border: 1px solid #ddd;
+}
+
+.column {
+  flex: 1 1 200px;
+  max-width: 220px;
+  background-color: #fafafa;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+h2 {
+  font-size: 16px;
+  border-bottom: 2px solid #3498db; /* blue underline */
+  margin-bottom: 10px;
+  color: #2c3e50;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  margin: 5px 0;
+}
+
+a {
+  text-decoration: none;
+  color: #34495e;
+}
+
+a:hover {
+  color: #2980b9; /* brighter blue hover */
+}
+
+select {
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 5px;
+}
+
+.button {
+  display: block;
+  background-color: #27ae60; /* green button */
+  color: white;
+  padding: 8px;
+  text-align: center;
+  text-decoration: none;
+  margin: 10px 0;
+  border-radius: 4px;
+}
+
+.button:hover {
+  background-color: #2ecc71; /* lighter green hover */
+}
+
+.search-box {
+  width: 100%;
+  padding: 5px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+}
+
+.calendar {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.calendar table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.calendar th {
+  background-color: #3498db; /* blue header */
+  color: white;
+}
+
+.calendar th, .calendar td {
+  border: 1px solid #ccc;
+  padding: 5px;
+  text-align: center;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  background-color: #2c3e50;
+  margin-top: 20px;
+  font-size: 14px;
+  color: white;
+}
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Craigslist Clone</h1>
+    <nav>
+      <a href="#">Post an Ad</a> | 
+      <a href="#">Search</a> | 
+      <a href="#">Help</a>
+    </nav>
+  </header>
+
+  <div class="layout">
+    <!-- Left Sidebar -->
+    <div class="sidebar">
+      <a href="#" class="button">Post an Ad</a>
+      <input type="text" class="search-box" placeholder="Search Craigslist">
+
+      <div class="calendar">
+        <h2>October 2025</h2>
+        <table>
+          <tr>
+            <th>S</th><th>M</th><th>T</th><th>W</th><th>T</th><th>F</th><th>S</th>
+          </tr>
+          <tr><td></td><td></td><td></td><td>1</td><td>2</td><td>3</td><td>4</td></tr>
+          <tr><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td></tr>
+          <tr><td>12</td><td>13</td><td>14</td><td>15</td><td>16</td><td>17</td><td>18</td></tr>
+          <tr><td>19</td><td>20</td><td>21</td><td>22</td><td>23</td><td>24</td><td>25</td></tr>
+          <tr><td>26</td><td>27</td><td>28</td><td>29</td><td>30</td><td>31</td><td></td></tr>
+        </table>
+      </div>
+
+      <h2>Info</h2>
+      <ul>
+        <li><a href="#">Help, FAQ, Abuse, Legal</a></li>
+        <li><a href="#">Avoid Scams & Fraud</a></li>
+        <li><a href="#">Personal Safety Tips</a></li>
+        <li><a href="#">About Craigslist</a></li>
+        <li><a href="#">Best-of-Craigslist</a></li>
+        <li><a href="#">What's New</a></li>
+        <li><a href="#">System Status</a></li>
+      </ul>
+    </div>
+
+    <!-- Main Categories -->
+    <div class="main">
+      <div class="column">
+        <h2>Community</h2>
+        <ul>
+          <li><a href="example1.html">Activities</a></li>
+          <li><a href="example1.html">Artists</a></li>
+          <li><a href="example1.html">Childcare</a></li>
+          <li><a href="example1.html">Classes</a></li>
+          <li><a href="example1.html">Events</a></li>
+          <li><a href="example1.html">General</a></li>
+          <li><a href="example1.html">Groups</a></li>
+          <li><a href="example1.html">Local News</a></li>
+          <li><a href="example1.html">Lost+Found</a></li>
+          <li><a href="example1.html">Missed Connections</a></li>
+          <li><a href="example1.html">Musicians</a></li>
+          <li><a href="example1.html">Pets</a></li>
+          <li><a href="example1.html">Politics</a></li>
+          <li><a href="example1.html">Rants & Raves</a></li>
+          <li><a href="example1.html">Rideshare</a></li>
+          <li><a href="example1.html">Volunteers</a></li>
+        </ul>
+      </div>
+
+      <div class="column">
+        <h2>Housing</h2>
+        <ul>
+          <li><a href="Housing.html">Apts / Housing</a></li>
+          <li><a href="Housing.html">Housing Swap</a></li>
+          <li><a href="Housing.html">Housing Wanted</a></li>
+          <li><a href="Housing.html">Office / Commercial</a></li>
+          <li><a href="Housing.html">Parking / Storage</a></li>
+          <li><a href="Housing.html">Real Estate for Sale</a></li>
+          <li><a href="Housing.html">Rooms / Shared</a></li>
+          <li><a href="Housing.html">Rooms Wanted</a></li>
+          <li><a href="Housing.html">Sublets / Temporary</a></li>
+          <li><a href="Housing.html">Vacation Rentals</a></li>
+        </ul>
+      </div>
+ <div class="column">
+        <h2>Jobs</h2>
+        <ul>
+          <li><a href="Jobs.html">Accounting + Finance</a></li>
+          <li><a href="Jobs.html">Admin / Office</a></li>
+          <li><a href="Jobs.html">Arch / Engineering</a></li>
+          <li><a href="Jobs.html">Art / Media / Design</a></li>
+          <li><a href="Jobs.html">Biotech / Science</a></li>
+          <li><a href="Jobs.html">Business / Mgmt.</a></li>
+          <li><a href="Jobs.html">Customer Service</a></li>
+          <li><a href="Jobs.html">Education</a></li>
+          <li><a href="Jobs.html">Food / Bev / Hosp</a></li>
+          <li><a href="Jobs.html">General Labor</a></li>
+          <li><a href="Jobs.html">Government</a></li>
+          <li><a href="Jobs.html">Human Resources</a></li>
+          <li><a href="Jobs.html">Legal / Paralegal</a></li>
+          <li><a href="Jobs.html">Manufacturing</a></li>
+          <li><a href="Jobs.html">Marketing / PR / Ad</a></li>
+          <li><a href="Jobs.html">Medical / Health</a></li>
+          <li><a href="Jobs.html">Nonprofit Sector</a></li>
+          <li><a href="Jobs.html">Real Estate</a></li>
+          <li><a href="Jobs.html">Retail / Wholesale</a></li>
+          <li><a href="Jobs.html">Sales / Biz Dev</a></li>
+          <li><a href="Jobs.html">Salon / Spa / Fitness</a></li>
+          <li><a href="Jobs.html">Security</a></li>
+          <li><a href="Jobs.html">Skilled Trade / Craft</a></li>
+          <li><a href="Jobs.html">Software / QA / DBA</a></li>
+          <li><a href="Jobs.html">Systems / Network</a></li>
+          <li><a href="Jobs.html">Technical Support</a></li>
+          <li><a href="Jobs.html">Transport</a></li>
+        </ul>
+      </div>
+
+      <div class="column">
+        <h2>Services</h2>
+        <ul>
+          <li><a href="Services.html">Automotive</a></li>
+          <li><a href="Services.html">Beauty</a></li>
+          <li><a href="Services.html">Computer</a></li>
+          <li><a href="Services.html">Creative</a></li>
+          <li><a href="Services.html">Cycle</a></li>
+          <li><a href="Services.html">Event</a></li>
+          <li><a href="Services.html">Farm + Garden</a></li>
+          <li><a href="Services.html">Financial</a></li>
+          <li><a href="Services.html">Household</a></li>
+          <li><a href="Services.html">Labor / Move</a></li>
+          <li><a href="Services.html">Legal</a></li>
+          <li><a href="Services.html">Lessons</a></li>
+          <li><a href="Services.html">Marine</a></li>
+          <li><a href="Services.html">Pet</a></li>
+          <li><a href="Services.html">Real Estate</a></li>
+          <li><a href="Services.html">Skilled Trade</a></li>
+          <li><a href="Services.html">Small Biz Ads</a></li>
+          <li><a href="Services.html">Therapeutic</a></li>
+          <li><a href="Services.html">Travel / Vacation</a></li>
+          <li><a href="Services.html">Write / Edit / Translate</a></li>
+        </ul>
+      </div>
+
+      <div class="column">
+        <h2>For Sale</h2>
+        <ul>
+          <li><a href="Forsale.html">Antiques</a></li>
+          <li><a href="Forsale.html">Appliances</a></li>
+          <li><a href="Forsale.html">Arts + Crafts</a></li>
+          <li><a href="Forsale.html">Auto Parts</a></li>
+          <li><a href="Forsale.html">Baby + Kid</a></li>
+          <li><a href="Forsale.html">Barter</a></li>
+          <li><a href="Forsale.html">Bikes</a></li>
+          <li><a href="Forsale.html">Boats</a></li>
+          <li><a href="Forsale.html">Books</a></li>
+          <li><a href="Forsale.html">Business</a></li>
+          <li><a href="Forsale.html">Cars + Trucks</a></li>
+          <li><a href="Forsale.html">CDs / DVDs / VHS</a></li>
+          <li><a href="Forsale.html">Clothes + Accessories</a></li>
+          <li><a href="Forsale.html">Collectibles</a></li>
+          <li><a href="Forsale.html">Computers</a></li>
+          <li><a href="Forsale.html">Electronics</a></li>
+          <li><a href="Forsale.html">Free</a></li>
+          <li><a href="Forsale.html">Furniture</a></li>
+          <li><a href="Forsale.html">Garage Sale</a></li>
+          <li><a href="Forsale.html">General</a></li>
+          <li><a href="Forsale.html">Heavy Equipment</a></li>
+          <li><a href="Forsale.html">Household</a></li>
+          <li><a href="Forsale.html">Jewelry</a></li>
+          <li><a href="Forsale.html">Materials</a></li>
+          <li><a href="Forsale.html">Motorcycles</a></li>
+          <li><a href="Forsale.html">Music Instruments</a></li>
+          <li><a href="Forsale.html">Photo / Video</a></li>
+          <li><a href="Forsale.html">Sporting</a></li>
+          <li><a href="Forsale.html">Tickets</a></li>
+          <li><a href="Forsale.html">Tools</a></li>
+          <li><a href="Forsale.html">Toys + Games</a></li>
+          <li><a href="Forsale.html">Trailers</a></li>
+          <li><a href="Forsale.html">Wanted</a></li>
+        </ul>
+      </div>
+
+      <div class="column">
+        <h2>Discussion Forums</h2>
+        <ul>
+         <li><a href="Forums.html">Advice</a></li>
+<li><a href="Forums.html">Apple</a></li>
+<li><a href="Forums.html">Arts</a></li>
+<li><a href="Forums.html">Autos</a></li>
+<li><a href="Forums.html">Beauty</a></li>
+<li><a href="Forums.html">Celebs</a></li>
+<li><a href="Forums.html">Comp</a></li>
+<li><a href="Forums.html">DIY</a></li>
+<li><a href="Forums.html">Food</a></li>
+<li><a href="Forums.html">Games</a></li>
+<li><a href="Forums.html">Health</a></li>
+<li><a href="Forums.html">History</a></li>
+<li><a href="Forums.html">Housing</a></li>
+<li><a href="Forums.html">Jobs</a></li>
+<li><a href="Forums.html">Legal</a></li>
+<li><a href="Forums.html">Money</a></li>
+<li><a href="Forums.html">Music</a></li>
+<li><a href="Forums.html">Parent</a></li>
+<li><a href="Forums.html">Pets</a></li>
+<li><a href="Forums.html">Politics</a></li>
+<li><a href="Forums.html">Religion</a></li>
+<li><a href="Forums.html">Science</a></li>
+<li><a href="Forums.html">Sports</a></li>
+<li><a href="Forums.html">Travel</a></li>
+<li><a href="Forums.html">TV</a></li>
+<li><a href="Forums.html">Video</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Right Sidebar -->
+    <div class="regions">
+      <h2>Languages</h2>
+      <select>
+        <option>English</option>
+        <option>Spanish</option>
+        <option>French</option>
+        <option>German</option>
+        <option>Chinese</option>
+        <option>Japanese</option>
+      </select>
+
+      <h2>Regions</h2>
+      <ul>
+        <li><a href="#">US Cities</a></li>
+        <li><a href="#">Canada</a></li>
+        <li><a href="#">Europe</a></li>
+        <li><a href="#">Asia</a></li>
+        <li><a href="#">Australia</a></li>
+        <li><a href="#">Latin America</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2025 Craigslist Clone. All rights reserved.
+  </footer>
+
+</body>
+</html>
